@@ -1,0 +1,11 @@
+Department,Semester,Section,Day,Start_Time,End_Time,Subject,Teacher_Employee_ID
+BCA,3,A,Monday,09:00,10:00,DBMS,T001
+BCA,3,A,Monday,10:00,11:00,Python,T002
+BCA,3,A,Monday,11:00,12:00,Web Technology,T004
+BCA,3,A,Tuesday,09:00,10:00,Computer Networks,T003
+BCA,3,A,Tuesday,10:00,11:00,Software Engineering,T005
+BCA,3,B,Monday,09:00,10:00,Python,T002
+BCA,3,B,Monday,10:00,11:00,DBMS,T001
+BCA,3,B,Tuesday,09:00,10:00,Web Technology,T004
+BBA,3,A,Monday,09:00,10:00,Mathematics,T006
+BBA,3,A,Tuesday,09:00,10:00,Mathematics,T006

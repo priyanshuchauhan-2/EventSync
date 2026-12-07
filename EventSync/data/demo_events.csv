@@ -1,0 +1,6 @@
+Event_Name,Date,Start_Time,End_Time,Venue,Description,Manager
+Coding Competition,Next Monday,15:00,16:00,Seminar Hall,Open coding competition for all departments.,EM001
+Hackathon,Next Monday,10:15,10:45,Innovation Lab,24-hour themed hackathon (overlaps BCA 3-G DBMS class).,EM001
+Coding Marathon,Next Monday,10:30,12:00,Computer Lab 2,Extended coding marathon spanning two class periods (DBMS + Python).,EM001
+AI Workshop,Next Monday,13:00,14:00,Seminar Hall 2,Hands-on workshop on applied AI (scheduled during BCA 3-G free period).,EM001
+Quiz Championship,Last Week,10:00,11:00,Auditorium,Inter-department quiz championship (already completed with attendance marked).,EM001

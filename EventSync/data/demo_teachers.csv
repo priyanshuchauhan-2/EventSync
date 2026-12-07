@@ -1,0 +1,8 @@
+Employee_ID,Name,Department,Email,Role
+T001,Amit Sharma,BCA,amit.sharma@eventsync.edu,TEACHER
+T002,Neha Joshi,BCA,neha.joshi@eventsync.edu,TEACHER
+T003,Deepak Verma,BCA,deepak.verma@eventsync.edu,TEACHER
+T004,Anjali Rawat,BCA,anjali.rawat@eventsync.edu,TEACHER
+T005,Rohit Singh,BCA,rohit.singh@eventsync.edu,TEACHER
+T006,Pooja Mehta,BCA,pooja.mehta@eventsync.edu,TEACHER
+EM001,Suresh Nair,BCA,suresh.nair@eventsync.edu,EVENT_MANAGER
